@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/student-registration-system/static/css/main.6d739fa5.css",
+    "main.js": "/student-registration-system/static/js/main.c98705c8.js",
+    "static/js/453.71b28563.chunk.js": "/student-registration-system/static/js/453.71b28563.chunk.js",
+    "index.html": "/student-registration-system/index.html",
+    "main.6d739fa5.css.map": "/student-registration-system/static/css/main.6d739fa5.css.map",
+    "main.c98705c8.js.map": "/student-registration-system/static/js/main.c98705c8.js.map",
+    "453.71b28563.chunk.js.map": "/student-registration-system/static/js/453.71b28563.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d739fa5.css",
+    "static/js/main.c98705c8.js"
+  ]
+}
